@@ -108,7 +108,7 @@
         <!-- Left Copy -->
         <div class="lg:col-span-6 space-y-6">
           <div class="inline-flex flex-wrap items-center gap-2">
-            <span class="gold-pill px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase font-mono-code">DAY 08/100 • LIVE DEMO</span>
+            <span class="gold-pill px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase font-mono-code">DAY 10/100 • LIVE DEMO</span>
             <span class="px-3 py-1 rounded-full text-xs font-medium bg-cyan-400/10 text-cyan-300 border border-cyan-400/30">Chennai, India</span>
           </div>
 
@@ -138,8 +138,8 @@
           <!-- Quick Metrics -->
           <div class="grid grid-cols-3 gap-3 pt-2 max-w-md">
             <div class="glass-panel rounded-xl p-3">
-              <div class="text-lg sm:text-xl font-extrabold text-cyan-300">7 Shorts</div>
-              <div class="text-xs text-slate-400">326 Total Views</div>
+              <div class="text-lg sm:text-xl font-extrabold text-cyan-300">10 Shorts</div>
+              <div class="text-xs text-slate-400">890 Total Views</div>
             </div>
             <div class="glass-panel rounded-xl p-3">
               <div class="text-lg sm:text-xl font-extrabold text-amber-300">5 Books</div>
@@ -228,8 +228,8 @@
           </div>
 
           <div class="glass-panel rounded-xl px-4 py-3 flex flex-wrap items-center gap-4 text-xs sm:text-sm">
-            <div><span class="text-slate-400">Avg Views/Short:</span> <strong class="text-cyan-300">163.0</strong></div>
-            <div><span class="text-slate-400">Top Short:</span> <strong class="text-amber-300">238 Views</strong></div>
+            <div><span class="text-slate-400">Avg Views/Short:</span> <strong class="text-cyan-300">98.9</strong></div>
+            <div><span class="text-slate-400">Top Short:</span> <strong class="text-amber-300">240 Views</strong></div>
             <a href="https://www.youtube.com/@WorkflowTamizha" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-cyan-300 font-semibold hover:underline">
               <span>YouTube Channel</span>
               <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
@@ -402,13 +402,22 @@
       ];
 
       const PROMPTS = [
+  {
+    id: "prm-nano-banana-3",
+    day: "DAY 09/100",
+    title: "Google Nano Banana 3 — 1-Tap Layer Split & Tamil Posters",
+    category: "AI Tools",
+    views: "219 IG Views • 67 YT Views",
+    ytUrl: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    prompt: "Split this flat photo into separate editable layers (background, main subject, and text). Keep the original lighting and auto-fill the clean background behind the subject. Export as high-resolution transparent PNG where needed."
+  },
         {
           id: "prm-3d-portfolio",
           day: "DAY 08/100",
           title: "Free 3D Animated Portfolio Website with AI",
           category: "Video & 3D",
-          views: "Queued • Dec 17",
-          ytUrl: "https://www.youtube.com/@WorkflowTamizha",
+          views: "Posted • 54 Views",
+          ytUrl: "https://threejs.org/",
           prompt: "Build a single-file responsive 3D interactive portfolio using Three.js WebGL and Tailwind CSS in dark navy (#0A1020) with cyan (#00E5FF) and gold (#FFD60A) accents. Include an interactive orbital 3D core with shape switcher, a filterable project grid, and a copyable AI prompt hub."
         },
         {
@@ -416,8 +425,8 @@
           day: "DAY 07/100",
           title: "Google Labs Pomelli — AI Brand & Visuals",
           category: "AI Tools",
-          views: "88 Views",
-          ytUrl: "https://www.youtube.com/watch?v=X_W84IaHpMM",
+          views: "200 Views",
+          ytUrl: "https://labs.google/",
           prompt: "Analyze my brand DNA from a single URL and generate 3 cohesive social campaign concepts: a bold contrast hook, a minimalist product card, and a 15-second vertical reel storyboard in Tamil-English creator tone."
         },
         {
@@ -425,8 +434,8 @@
           day: "DAY 06/100",
           title: "OpenAI Skydive — Viral Hook Script",
           category: "Video & 3D",
-          views: "238 Views (Top)",
-          ytUrl: "https://www.youtube.com/watch?v=13cDIfFl7AE",
+          views: "240 Views (Top)",
+          ytUrl: "https://openai.com/index/meet-skydive/",
           prompt: "Write a 45-second YouTube Short script in Tanglish using a high-impact Myth-Bust Hook in the first 3 seconds, 3 punchy visual beats under 12 words each, and a 1-word Comment 'FREE' call-to-action at the end."
         },
         {
@@ -434,8 +443,8 @@
           day: "PIPELINE",
           title: "Pop Viral Caption & -14 LUFS Short Spec",
           category: "Automation",
-          views: "v3.2 Engine",
-          ytUrl: "https://www.youtube.com/@WorkflowTamizha",
+          views: "v4.5.3 / v3.3.1 Engine",
+          ytUrl: "https://ffmpeg.org/",
           prompt: "Generate a 1080x1920 30 FPS vertical video pipeline in Python + FFmpeg with active-word 1.22x pop bounce captions, 4px black outline stroke, trailing silence trim for seamless looping, and EBU R128 -14 LUFS loudness normalization."
         }
       ];
@@ -628,7 +637,7 @@
               </div>
               <a href="${item.ytUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-white/5 text-slate-200 text-xs font-semibold hover:bg-white/10 transition-colors">
                 <i data-lucide="play-circle" class="w-3.5 h-3.5 text-rose-400"></i>
-                <span>Watch on YouTube</span>
+                <span>Official Source</span>
               </a>
             </div>
           </article>
