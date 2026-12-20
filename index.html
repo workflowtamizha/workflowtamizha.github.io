@@ -61,6 +61,19 @@
       height: 100%;
     }
   </style>
+<style>
+html{scroll-behavior:smooth}
+body{background:#070B14;color:#E6EDF7}
+::selection{background:#00C878;color:#04120A}
+a,button{transition:all .2s ease}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #00C878;outline-offset:2px}
+.glass-panel{backdrop-filter:blur(10px);border-radius:1rem}
+#prompts-grid>*,#books-grid>*,#projects-grid>*{transition:transform .25s ease,border-color .25s ease}
+#prompts-grid>*:hover,#books-grid>*:hover,#projects-grid>*:hover{transform:translateY(-4px)}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-thumb{background:#1E3A34;border-radius:8px}::-webkit-scrollbar-track{background:#070B14}
+@media (max-width:640px){h1{line-height:1.15}section{scroll-margin-top:80px}}
+section{scroll-margin-top:90px}
+</style>
 </head>
 <body class="antialiased selection:bg-cyan-400/30 selection:text-cyan-200">
 
