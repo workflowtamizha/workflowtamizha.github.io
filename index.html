@@ -401,7 +401,7 @@
         }
       ];
 
-      const PROMPTS = [
+      const PROMPTS = [ { id: "prm-google-ai-plus-student", day: "DAY 11/100", date: "2026-12-20", keyword: "STUDENT", title: "Google AI Plus FREE for 1 Year in India (Dec 31, 2026 Deadline)", category: "Student / ₹0 Workflow", views: "2026-12-20 • Keyword: STUDENT • Student / ₹0 Workflow", summary: "Eligible Indian university students (18+) can claim 12 months of Google AI Plus (400 GB storage, 2x Gemini limits, Gemini Omni, study notebooks) at ₹0 until December 31, 2026. Add an 11-month cancel reminder to avoid ₹399/month auto-renewal.", ytUrl: "https://gemini.google/in/students/?hl=en-IN", links: [ { label: "Google Gemini for Students (India Official Portal)", url: "https://gemini.google/in/students/?hl=en-IN" }, { label: "Google Official Blog Announcement", url: "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/" }, { label: "India Eligibility & Auto-Pay Checklist Guide (matriXO)", url: "https://www.matrixo.in/blog/google-ai-plus-free-students-india" } ], prompt: "Remind me in 11 months to review and cancel my Google AI Plus student subscription before ₹399/month auto-renewal starts, and list 3 ways to back up my 400 GB Google Drive files safely." },
   {
     id: "prm-nano-banana-3",
     day: "DAY 09/100",
@@ -606,7 +606,7 @@
         const q = promptQuery.trim().toLowerCase();
         const filtered = PROMPTS.filter((item) => {
           const catOk = activePromptCat === "all" || item.category === activePromptCat;
-          const qOk = !q || item.title.toLowerCase().includes(q) || item.prompt.toLowerCase().includes(q) || item.day.toLowerCase().includes(q);
+          const qOk = !q || item.title.toLowerCase().includes(q) || item.prompt.toLowerCase().includes(q) || item.day.toLowerCase().includes(q) || (item.summary || "").toLowerCase().includes(q) || (item.keyword || "").toLowerCase().includes(q) || (item.category || "").toLowerCase().includes(q);
           return catOk && qOk;
         });
 
@@ -622,8 +622,8 @@
                 <span class="gold-pill px-2.5 py-0.5 rounded-full text-xs font-bold font-mono-code">${item.day}</span>
                 <span class="text-xs text-slate-400">${item.views}</span>
               </div>
-              <h3 class="text-lg font-bold text-white">${item.title}</h3>
-              <div class="mt-3 p-3.5 rounded-xl bg-[#070B16] border border-white/10 text-xs sm:text-sm text-slate-300 font-mono-code leading-relaxed">${item.prompt}</div>
+              <h3 class="text-lg font-bold text-white">${item.title}</h3>${item.summary ? `<p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">${item.summary}</p>` : ""}
+              <div class="mt-3 p-3.5 rounded-xl bg-[#070B16] border border-white/10 text-xs sm:text-sm text-slate-300 font-mono-code leading-relaxed">${item.prompt}</div>${Array.isArray(item.links) && item.links.length ? `<ul class="mt-3 space-y-1.5 text-xs">${item.links.map((lnk) => `<li><a href="${lnk.url}" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:underline">↗ ${lnk.label}</a></li>`).join("")}</ul>` : ""}
             </div>
             <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
               <div class="flex items-center gap-2">
