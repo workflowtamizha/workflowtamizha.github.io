@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <style>
     :root {
@@ -764,10 +764,10 @@ section{scroll-margin-top:90px}
         // Lighting
         const ambient = new THREE.AmbientLight(0xffffff, 0.7);
         scene.add(ambient);
-        const pointCyan = new THREE.PointLight(0x00E5FF, 2.2, 20);
+        const pointCyan = new THREE.PointLight(0x00E5FF, 60, 20, 2);
         pointCyan.position.set(3, 3, 4);
         scene.add(pointCyan);
-        const pointGold = new THREE.PointLight(0xFFD60A, 1.5, 20);
+        const pointGold = new THREE.PointLight(0xFFD60A, 40, 20, 2);
         pointGold.position.set(-3, -2, 3);
         scene.add(pointGold);
 
@@ -788,7 +788,7 @@ section{scroll-margin-top:90px}
         });
 
         const coreMesh = new THREE.Mesh(geometries.icosahedron, material);
-        scene.add(coreMesh);
+        scene.add(coreMesh);       /* JARVIS arc-reactor core */       const reactorMat = new THREE.MeshStandardMaterial({ color: 0xBFF3FF, emissive: 0x00E5FF, emissiveIntensity: 2.4, metalness: 0.1, roughness: 0.2 });       const reactorCore = new THREE.Mesh(new THREE.SphereGeometry(0.52, 48, 48), reactorMat);       scene.add(reactorCore);       const reactorGlowMat = new THREE.MeshBasicMaterial({ color: 0x00E5FF, transparent: true, opacity: 0.16, blending: THREE.AdditiveBlending, depthWrite: false });       const reactorGlow = new THREE.Mesh(new THREE.SphereGeometry(0.82, 48, 48), reactorGlowMat);       scene.add(reactorGlow);       const reactorHalo = new THREE.Mesh(new THREE.SphereGeometry(1.08, 48, 48), new THREE.MeshBasicMaterial({ color: 0x00E5FF, transparent: true, opacity: 0.06, blending: THREE.AdditiveBlending, depthWrite: false }));       scene.add(reactorHalo);       const reactorLight = new THREE.PointLight(0x00E5FF, 18, 9, 2);       scene.add(reactorLight);       const reactorRingMat2 = new THREE.MeshBasicMaterial({ color: 0x00E5FF, transparent: true, opacity: 0.85 });       const reactorRing2 = new THREE.Mesh(new THREE.TorusGeometry(2.2, 0.016, 12, 160), reactorRingMat2);       reactorRing2.rotation.set(Math.PI / 2.4, 0.5, 0);       scene.add(reactorRing2);       const reactorNodes = new THREE.Group();       for (let i = 0; i < 12; i++) { const node = new THREE.Mesh(new THREE.SphereGeometry(0.055, 16, 16), reactorRingMat2); const a = (i / 12) * Math.PI * 2; node.position.set(Math.cos(a) * 2.2, Math.sin(a) * 2.2, 0); reactorNodes.add(node); }       reactorRing2.add(reactorNodes);       const reactorRingMat3 = new THREE.MeshBasicMaterial({ color: 0x7DD3FC, transparent: true, opacity: 0.55 });       const reactorRing3 = new THREE.Mesh(new THREE.TorusGeometry(2.48, 0.012, 12, 180), reactorRingMat3);       reactorRing3.rotation.set(0.6, Math.PI / 3, 0.4);       scene.add(reactorRing3);
 
         // Orbital Ring
         const ringGeo = new THREE.TorusGeometry(1.95, 0.025, 16, 80);
@@ -798,21 +798,21 @@ section{scroll-margin-top:90px}
         scene.add(ringMesh);
 
         // Starfield Particles
-        const particleCount = 160;
+        const particleCount = window.innerWidth < 768 ? 240 : 460;
         const pos = new Float32Array(particleCount * 3);
         for (let i = 0; i < particleCount * 3; i++) {
           pos[i] = (Math.random() - 0.5) * 10;
         }
         const pGeo = new THREE.BufferGeometry();
         pGeo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
-        const pMat = new THREE.PointsMaterial({ color: 0x7DD3FC, size: 0.04, transparent: true, opacity: 0.8 });
+        const pMat = new THREE.PointsMaterial({ color: 0x7DD3FC, size: 0.045, transparent: true, opacity: 0.9, blending: THREE.AdditiveBlending, depthWrite: false });
         const particles = new THREE.Points(pGeo, pMat);
         scene.add(particles);
 
         // Mouse / Touch Parallax
         let targetX = 0;
         let targetY = 0;
-        wrap.addEventListener("pointermove", (e) => {
+        wrap.addEventListener("touchmove", (e) => { const t = e.touches[0]; if (!t) return; const rect = wrap.getBoundingClientRect(); targetX = ((t.clientX - rect.left) / rect.width - 0.5) * 1.4; targetY = ((t.clientY - rect.top) / rect.height - 0.5) * 1.4; }, { passive: true }); wrap.addEventListener("pointerleave", () => { targetX = 0; targetY = 0; }); wrap.addEventListener("touchend", () => { targetX = 0; targetY = 0; }); wrap.addEventListener("pointermove", (e) => {
           const rect = wrap.getBoundingClientRect();
           targetX = ((e.clientX - rect.left) / rect.width - 0.5) * 1.4;
           targetY = ((e.clientY - rect.top) / rect.height - 0.5) * 1.4;
@@ -842,7 +842,7 @@ section{scroll-margin-top:90px}
             const t = themeColors[dot.getAttribute("data-theme")];
             if (t) {
               material.color.setHex(t.main);
-              ringMat.color.setHex(t.ring);
+              ringMat.color.setHex(t.ring); reactorMat.emissive.setHex(t.main); reactorGlowMat.color.setHex(t.main); reactorRingMat2.color.setHex(t.main); reactorLight.color.setHex(t.main);
             }
             document.querySelectorAll(".theme-dot").forEach((d) => d.classList.remove("ring-2", "ring-white/80"));
             dot.classList.add("ring-2", "ring-white/80");
@@ -864,21 +864,21 @@ section{scroll-margin-top:90px}
           const h = Math.max(wrap.clientHeight, 1);
           camera.aspect = w / h;
           camera.updateProjectionMatrix();
-          renderer.setSize(w, h);
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2)); renderer.setSize(w, h);
         });
 
         // Animation Loop
-        let animId = null;
+        let animId = null; let heroRafId = null; let heroRunning = true; let heroElapsed = 0; let heroLast = performance.now();
         function animate() {
-          animId = requestAnimationFrame(animate);
+          if (!heroRunning) return; animId = requestAnimationFrame(animate); heroRafId = animId;
           coreMesh.rotation.y += 0.007 + (targetX - coreMesh.rotation.y) * 0.03;
           coreMesh.rotation.x += 0.004 + (targetY - coreMesh.rotation.x) * 0.03;
-          ringMesh.rotation.z -= 0.005;
+          ringMesh.rotation.z -= 0.005; heroElapsed += Math.min((performance.now() - heroLast) / 1000, 0.05); heroLast = performance.now(); const elapsed = heroElapsed; reactorRing2.rotation.z = elapsed * 0.45; reactorRing2.rotation.x = Math.PI / 2.4 + Math.sin(elapsed * 0.6) * 0.25; reactorRing3.rotation.z = -elapsed * 0.32; reactorRing3.rotation.y = Math.PI / 3 + Math.cos(elapsed * 0.5) * 0.3; reactorCore.scale.setScalar(1 + Math.sin(elapsed * 3.2) * 0.06); reactorGlow.scale.setScalar(1 + Math.sin(elapsed * 3.2) * 0.12); reactorHalo.scale.setScalar(1 + Math.sin(elapsed * 2.1) * 0.08); reactorMat.emissiveIntensity = 2.2 + Math.sin(elapsed * 3.2) * 0.7; reactorLight.intensity = 16 + Math.sin(elapsed * 3.2) * 5;
           particles.rotation.y += 0.0012;
           renderer.render(scene, camera);
         }
         if (animId) cancelAnimationFrame(animId);
-        animate();
+        document.addEventListener("visibilitychange", () => { if (document.hidden) { heroRunning = false; if (heroRafId) cancelAnimationFrame(heroRafId); } else if (!heroRunning) { heroRunning = true; heroLast = performance.now(); animate(); } }); animate();
       }
 
       // Wire Up Events
