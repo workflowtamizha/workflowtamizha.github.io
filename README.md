@@ -1,1 +1,25 @@
-# workflowtamizha.github.io
+# Workflow Tamizha — Tanglish Creator OS
+
+**Problem → ₹0 Tool → 30 sec Result → Checklist**
+
+Daily AI shortcut Tanglish-la: oru audience problem, oru ₹0 tool, 30 second-la screen-proof result, apram ready checklist.
+
+## Six pillars
+
+1. **Daily AI Shortcut** — YouTube 6:00 PM IST, Instagram & Facebook 7:30 PM IST
+2. **PackCheck** — coming soon (innum live illa; launch angle)
+3. **Ready Prompts & Templates** — copy, paste, use, ₹0
+4. **Family Safety** — scam alerts + family group-ku share panna checklist
+5. **Free Apps + KDP Books** — free apps GitHub-la, A.K. Raman books Amazon KDP-la
+6. **Audience Problem → Next-Day Solution** — unga problem dhaan nalaikku topic
+
+Moat: **daily proof + free product + audience trust**. Same style, same hook, same colour, same ending — daily.
+
+## Links
+
+- Website: https://workflowtamizha.github.io/
+- YouTube: https://www.youtube.com/@WorkflowTamizha
+- Instagram: https://www.instagram.com/workflowtamizha/
+- Facebook: https://www.facebook.com/workflowtamizha/
+- GitHub: https://github.com/workflowtamizha
+- Email: workflowtamizha@gmail.com
