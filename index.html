@@ -306,7 +306,7 @@ button.copy-prompt:hover{box-shadow:0 4px 20px rgba(56,224,255,.45)}
     <div class="panel progress-wrap">
       <div class="progress-meta"><span>100-DAY CHALLENGE</span><span>DAY 15 COMPLETE · DAY 16 IN PROGRESS · 85 TO GO</span></div>
       <div class="progress" role="progressbar" aria-valuenow="15" aria-valuemin="0" aria-valuemax="100" aria-label="100 day challenge progress"><div id="progressBar"></div></div>
-      <p class="progress-note">Daily oru Short, daily oru Reel — no skip. Fixed timing: YouTube 6:00 PM, Instagram 7:00 PM, Facebook 7:30 PM IST.</p>
+      <p class="progress-note">Daily oru Short, daily oru Reel — no skip. Fixed timing: Secondary YouTube 12:30 PM, Secondary Instagram/Facebook 1:00 PM, Main YouTube 6:00 PM, Main Instagram 7:00 PM, Main Facebook 7:30 PM IST.</p>
     </div>
   </section>
 
@@ -315,14 +315,27 @@ button.copy-prompt:hover{box-shadow:0 4px 20px rgba(56,224,255,.45)}
     <div class="sec-head"><h2>Daily Schedule</h2><span class="tag">IST · EVERY DAY</span></div>
     <div class="sched">
       <div class="panel">
+        <div class="when">12:30 PM IST · YOUTUBE</div>
+        <h3>Secondary Short</h3>
+        <p>Afternoon alert video — pudhu AI update, free tool illa automation trick, screen proof-oda short-aa.</p>
+        <a class="watch" href="https://www.youtube.com/@WorkflowTamizha" target="_blank" rel="noopener">Watch on YouTube →</a>
+      </div>
+      <div class="panel">
+        <div class="when">1:00 PM IST · INSTAGRAM &amp; FACEBOOK</div>
+        <h3>Secondary Reel</h3>
+        <p>Secondary video Reel format-la Instagram-layum Facebook Page-layum separate-aa varum.</p>
+        <a class="watch" href="https://www.instagram.com/workflowtamizha/" target="_blank" rel="noopener">Watch on Instagram →</a>
+        <div style="margin-top:14px"><a class="watch" href="https://www.facebook.com/workflowtamizha/" target="_blank" rel="noopener">Watch on Facebook →</a></div>
+      </div>
+      <div class="panel">
         <div class="when">6:00 PM IST · YOUTUBE</div>
-        <h3>Daily Short</h3>
+        <h3>Main Daily Short</h3>
         <p>30–40 seconds. Result-first hook, real screen proof, one-word comment trigger. Keyword comment pannunga, prompt/link reply-la varum.</p>
         <a class="watch" href="https://www.youtube.com/@WorkflowTamizha" target="_blank" rel="noopener">Watch on YouTube →</a>
       </div>
       <div class="panel">
         <div class="when">7:00 PM IST · INSTAGRAM</div>
-        <h3>Daily Reel</h3>
+        <h3>Main Daily Reel</h3>
         <p>Same tool, Reel format-la. Tanglish caption, CTA, apram unga comment-ku direct reply. Follow panna daily update miss aagadhu.</p>
         <a class="watch" href="https://www.instagram.com/workflowtamizha/" target="_blank" rel="noopener">Watch on Instagram →</a><div style="margin-top:14px"><div class="when">7:30 PM IST · FACEBOOK</div><p>Facebook Reel Page-la 7:30 PM-ku varum.</p><a class="watch" href="https://www.facebook.com/workflowtamizha/" target="_blank" rel="noopener">Watch on Facebook →</a></div>
       </div>
@@ -608,7 +621,7 @@ Reply in Tanglish, short bullet points, total under 300 words.</pre>
     <div class="faq">
       <details class="panel">
         <summary>Daily video eppo varum?</summary>
-        <p>YouTube Short daily <b>6:00 PM IST</b>, Instagram Reel daily <b>7:00 PM IST</b>, <a href="https://www.facebook.com/workflowtamizha/" target="_blank" rel="noopener">Facebook</a> Reel Page-la daily <b>7:30 PM IST</b>. Mela irukura countdown-la next drop-ku evlo neram irukku nu live-aa paakalam.</p>
+        <p>Secondary YouTube Short daily <b>12:30 PM IST</b>, Secondary Instagram/Facebook Reel daily <b>1:00 PM IST</b>, Main YouTube Short daily <b>6:00 PM IST</b>, Main Instagram Reel daily <b>7:00 PM IST</b>, <a href="https://www.facebook.com/workflowtamizha/" target="_blank" rel="noopener">Facebook</a> Reel Page-la daily <b>7:30 PM IST</b>. Mela irukura countdown-la next drop-ku evlo neram irukku nu live-aa paakalam.</p>
       </details>
       <details class="panel">
         <summary>Prompt eppadi kidaikkum?</summary>
@@ -713,6 +726,8 @@ function nextDrop(){
   var now = new Date();
   var istNow = new Date(now.toLocaleString("en-US",{timeZone:"Asia/Kolkata"}));
   var drops = [
+    {h:12,m:30,label:"Next Secondary YouTube Short",note:"12:30 PM IST-ku ready aagunga"},
+    {h:13,m:0,label:"Next Secondary Reel",note:"1:00 PM IST-ku ready aagunga"},
     {h:18,m:0,label:"Next YouTube Short",note:"6:00 PM IST-ku ready aagunga"},
     {h:19,m:0,label:"Next Instagram Reel",note:"7:00 PM IST-ku ready aagunga"},
     {h:19,m:30,label:"Next Facebook Reel",note:"7:30 PM IST-ku ready aagunga"}
@@ -721,7 +736,7 @@ function nextDrop(){
     var t = new Date(istNow); t.setHours(drops[i].h,drops[i].m||0,0,0);
     if(t > istNow) return {target:t, drop:drops[i], istNow:istNow};
   }
-  var t2 = new Date(istNow); t2.setDate(t2.getDate()+1); t2.setHours(18,0,0,0);
+  var t2 = new Date(istNow); t2.setDate(t2.getDate()+1); t2.setHours(12,30,0,0);
   return {target:t2, drop:drops[0], istNow:istNow};
 }
 function pad(n){return (n<10?"0":"")+n;}
