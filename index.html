@@ -860,11 +860,11 @@ document.getElementById("copyEmail").addEventListener("click", function(){
 </script>
 <script>
 (async function(){
-  var grid=document.getElementById("wtFeedGrid"),
-      upd=document.getElementById("wtFeedUpdated"),
+      var grid=document.getElementById("wtFeedGrid"),
       flt=document.getElementById("wtFeedFilters"),
+      upd=document.getElementById("wtFeedUpdated"),
       items=[];
-  function ytThumb(url){
+    function ytThumb(url){
     var m=(url||"").match(/(?:shorts\/|youtu\.be\/|v=)([A-Za-z0-9_-]{6,})/);
     return m ? "https://i.ytimg.com/vi/"+m[1]+"/hqdefault.jpg" : "";
   }
@@ -877,7 +877,7 @@ document.getElementById("copyEmail").addEventListener("click", function(){
   }
   function render(t){
     grid.textContent="";
-    var list=items.filter(function(x){return t==="ALL"||x.type===t;}).slice().reverse();
+        var list=items.filter(function(x){return t==="ALL"||x.type===t;}).slice().sort(function(a,b){return (b.date||"").localeCompare(a.date||"")||b.id.localeCompare(a.id);});
     if(!list.length){
       var d=document.createElement("div"); d.className="panel";
       d.textContent="No updates yet."; grid.appendChild(d); return;
