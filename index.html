@@ -1,5 +1,4 @@
 <!doctype html>
-<style>.logo .mark{background-image:url(instagram-profile-1080.jpg);background-size:cover;color:transparent!important}</style>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -20,7 +19,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Workflow Tamizha — Tanglish Creator OS | Daily ₹0 AI Shortcut">
 <meta name="twitter:description" content="Problem → ₹0 Tool → 30 sec Result → Checklist · YouTube 6:00 PM IST · Instagram &amp; Facebook 7:30 PM IST · Free prompts, free apps, A.K. Raman books.">
-<link rel="icon"type="image/jpeg"href="instagram-profile-1080.jpg">
+<link rel="icon" type="image/jpeg" href="instagram-profile-1080.jpg">
 <title>Workflow Tamizha — Tanglish Creator OS | Daily ₹0 AI Shortcut, Prompts &amp; Free Apps</title>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Workflow Tamizha","url":"https://workflowtamizha.github.io/","email":"workflowtamizha@gmail.com","description":"Tanglish Creator OS — Problem → ₹0 Tool → 30 sec Result → Checklist. Daily AI shortcut in Tamil, ready prompts and templates, family safety, free apps and A.K. Raman KDP books. YouTube 6:00 PM IST, Instagram and Facebook 7:30 PM IST.","sameAs":["https://www.youtube.com/@WorkflowTamizha","https://www.instagram.com/workflowtamizha/","https://github.com/workflowtamizha","https://www.facebook.com/workflowtamizha/"]}
@@ -233,6 +232,7 @@ button.copy-prompt:hover{box-shadow:0 4px 20px rgba(56,224,255,.45)}
 .os-note{color:var(--muted);max-width:62em;margin:0 0 18px}
 .coming{display:inline-block;border:1px solid rgba(255,201,77,.55);color:var(--gold);border-radius:999px;padding:3px 10px;font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11px;letter-spacing:.14em;margin-bottom:10px}
 </style>
+<style>.logo .mark{background-image:url(instagram-profile-1080.jpg);background-size:cover;color:transparent!important}</style>
 </head>
 <body>
 
@@ -461,7 +461,20 @@ button.copy-prompt:hover{box-shadow:0 4px 20px rgba(56,224,255,.45)}
       </a>
     </div>
   </section>
-
+<!-- LIVE AUTO-FEED (Synced from Google Sheet via GitHub Actions) -->
+<section class="wrap" id="live-feed">
+  <div class="sec-head"><h2>Live Auto-Feed</h2><span class="tag">AUTO-SYNCED · MV · SV · KDP</span></div>
+  <div class="filters" id="wtFeedFilters" role="group" aria-label="Filter live feed">
+    <button type="button" data-type="ALL" aria-pressed="true">All</button>
+    <button type="button" data-type="MV" aria-pressed="false">MV</button>
+    <button type="button" data-type="SV" aria-pressed="false">Alerts</button>
+    <button type="button" data-type="KDP" aria-pressed="false">Books</button>
+  </div>
+  <div class="videos" id="wtFeedGrid">
+    <div class="panel"><p style="color:var(--muted);margin:0;">Loading latest updates...</p></div>
+  </div>
+  <p class="progress-note" id="wtFeedUpdated"></p>
+</section>
   <!-- FREE PROMPT PACK -->
   <section class="wrap" id="prompts">
     <div class="sec-head"><h2>Free Prompt Pack</h2><span class="tag">COPY · PASTE · USE — ₹0</span></div>
@@ -823,7 +836,7 @@ function tick(){
 tick(); setInterval(tick,1000);
 
 // Book filter
-var buttons = document.querySelectorAll(".filters button");
+var buttons = document.querySelectorAll("#books .filters button");
 buttons.forEach(function(btn){
   btn.addEventListener("click", function(){
     buttons.forEach(function(b){ b.setAttribute("aria-pressed","false"); });
@@ -844,6 +857,74 @@ document.getElementById("copyEmail").addEventListener("click", function(){
     setTimeout(function(){ btn.textContent = "Copy Email"; }, 2000);
   });
 });
+</script>
+<script>
+(async function(){
+  var grid=document.getElementById("wtFeedGrid"),
+      upd=document.getElementById("wtFeedUpdated"),
+      flt=document.getElementById("wtFeedFilters"),
+      items=[];
+  function ytThumb(url){
+    var m=(url||"").match(/(?:shorts\/|youtu\.be\/|v=)([A-Za-z0-9_-]{6,})/);
+    return m ? "https://i.ytimg.com/vi/"+m[1]+"/hqdefault.jpg" : "";
+  }
+  function mkLink(label,href){
+    var a=document.createElement("a");
+    a.href=href; a.target="_blank"; a.rel="noopener";
+    a.textContent=label+" →";
+    a.style.marginRight="10px";
+    return a;
+  }
+  function render(t){
+    grid.textContent="";
+    var list=items.filter(function(x){return t==="ALL"||x.type===t;}).slice().reverse();
+    if(!list.length){
+      var d=document.createElement("div"); d.className="panel";
+      d.textContent="No updates yet."; grid.appendChild(d); return;
+    }
+    list.forEach(function(it){
+      var card=document.createElement("div"); card.className="panel video-card";
+      var th=ytThumb(it.yt_url);
+      if(th){
+        var img=document.createElement("img");
+        img.className="video-thumb"; img.src=th; img.loading="lazy";
+        img.alt=it.id+" thumbnail"; card.appendChild(img);
+      }
+      var badge=document.createElement("div"); badge.className="day-badge";
+      var inner=document.createElement("div");
+      var sm=document.createElement("small"); sm.textContent=it.type==="SV"?"SV":it.type;
+      var b=document.createElement("b"); b.style.fontSize="16px"; b.textContent=it.id.replace(/^[A-Z]+-/,"");
+      inner.append(sm,b); badge.appendChild(inner);
+
+      var body=document.createElement("div");
+      var h=document.createElement("h3"); h.textContent=it.title;
+      var p=document.createElement("p"); p.textContent=it.subtitle||it.date||"";
+      var go=document.createElement("span"); go.className="go";
+      if(it.yt_url) go.appendChild(mkLink("YouTube",it.yt_url));
+      if(it.ig_url) go.appendChild(mkLink("Instagram",it.ig_url));
+      if(it.fb_url) go.appendChild(mkLink("Facebook",it.fb_url));
+      if(it.amazon_url) go.appendChild(mkLink("Amazon",it.amazon_url));
+      body.append(h,p);
+      if(go.childNodes.length) body.appendChild(go);
+      card.append(badge,body); grid.appendChild(card);
+    });
+  }
+  flt.addEventListener("click",function(e){
+    var btn=e.target.closest("button[data-type]"); if(!btn) return;
+    flt.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",b===btn?"true":"false");});
+    render(btn.getAttribute("data-type"));
+  });
+  try{
+    var r=await fetch("./data/public_feed.json",{cache:"no-cache"});
+    if(!r.ok) throw new Error(r.status);
+    var data=await r.json();
+    items=Array.isArray(data.items)?data.items:[];
+    render("ALL");
+    if(data.updated_at) upd.textContent="Auto-synced: "+data.updated_at+" · Total live items: "+items.length;
+  }catch(e){
+    grid.innerHTML='<div class="panel"><p style="color:var(--muted);margin:0;">Feed loading soon...</p></div>';
+  }
+})();
 </script>
 </body>
 </html>
