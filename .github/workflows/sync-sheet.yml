@@ -37,7 +37,7 @@ jobs:
             git add data/public_feed.json
             git commit -m "chore: auto-sync public_feed.json from Google Sheet"
             git pull --rebase origin main
-          git push
+            git push
           else
             echo "No feed changes to commit."
           fi
