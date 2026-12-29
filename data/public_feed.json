@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29T01:20:30Z",
+  "updated_at": "2026-12-29T22:55:50Z",
   "counts": {
-    "mv": 13,
-    "sv": 5,
+    "mv": 14,
+    "sv": 6,
     "kdp": 11,
-    "total": 29
+    "total": 31
   },
   "items": [
     {
@@ -325,6 +325,28 @@
       "ig_url": "",
       "fb_url": "",
       "amazon_url": "https://www.amazon.in/dp/B0HXYLXTW8"
+    },
+    {
+      "id": "MV-014",
+      "type": "MV",
+      "date": "2026-12-29",
+      "title": "🤯 Agent ஓடும்போதே Control! ⚡ OpenAI Agents SDK v0.30.0 Tamil #openai #ai #shorts",
+      "subtitle": "OpenAI Agents SDK v0.30.0 — Live Input Before Handoff & Guardrail Control",
+      "yt_url": "https://youtube.com/shorts/YIqJL2D_bvU",
+      "ig_url": "https://www.instagram.com/reel/DhiPhNkpahu/",
+      "fb_url": "https://www.facebook.com/reel/4550514821869391",
+      "amazon_url": ""
+    },
+    {
+      "id": "SV-006",
+      "type": "SV",
+      "date": "2026-12-29",
+      "title": "🚨 66,772 Fake Loan App Scams! ⚠️ RBI Check பண்ணுங்க Tamil #scamalert #shorts",
+      "subtitle": "Fake Instant Loan Apps Scam — 66,772 Complaints in 2026 (MHA / I4C / RBI Alert)",
+      "yt_url": "https://youtube.com/shorts/VByfb4PAwGg",
+      "ig_url": "https://www.instagram.com/reel/Dhhi5eVp68K/",
+      "fb_url": "https://www.facebook.com/reel/1742982947364969",
+      "amazon_url": ""
     }
   ]
 }
