@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-27T17:51:10Z",
+  "updated_at": "2026-12-29T01:20:30Z",
   "counts": {
-    "mv": 12,
-    "sv": 4,
-    "kdp": 9,
-    "total": 25
+    "mv": 13,
+    "sv": 5,
+    "kdp": 11,
+    "total": 29
   },
   "items": [
     {
@@ -281,6 +281,50 @@
       "ig_url": "",
       "fb_url": "",
       "amazon_url": "https://www.amazon.in/dp/B0HN6NZ28D"
+    },
+    {
+      "id": "MV-013",
+      "type": "MV",
+      "date": "2026-12-28",
+      "title": "🤯 Single AI போதாது! ⚡ Qwen Code v0.32.0 Agent Team Tamil #ai #shorts",
+      "subtitle": "Qwen Code v0.32.0 — Open-Source AI Agent Team & Daemon CLI",
+      "yt_url": "https://youtube.com/shorts/YqjExL5KFc4",
+      "ig_url": "https://www.instagram.com/reel/Dhfqt3MpmJN/",
+      "fb_url": "https://facebook.com/reel/4629652920684821/",
+      "amazon_url": ""
+    },
+    {
+      "id": "SV-005",
+      "type": "SV",
+      "date": "2026-12-28",
+      "title": "🚨 Digital Arrest Video Call = 100% SCAM! ⚠️ I4C Alert Tamil #scamalert #shorts",
+      "subtitle": "Digital Arrest & Fake Police Video Call Scam — Official I4C Alert",
+      "yt_url": "https://youtube.com/shorts/2AnSE5vpIEc",
+      "ig_url": "https://www.instagram.com/reel/DhfBhEhpUFR/",
+      "fb_url": "https://facebook.com/reel/1511344117608235/",
+      "amazon_url": ""
+    },
+    {
+      "id": "BK-007",
+      "type": "KDP",
+      "date": "2026-12-27",
+      "title": "Espresso & Alibis in Pondicherry",
+      "subtitle": "Live Paperback on Amazon KDP (A.K. Raman)",
+      "yt_url": "",
+      "ig_url": "",
+      "fb_url": "",
+      "amazon_url": "https://www.amazon.in/dp/B0HXYQWHPG"
+    },
+    {
+      "id": "BK-008",
+      "type": "KDP",
+      "date": "2026-12-27",
+      "title": "The Indigo Vault",
+      "subtitle": "Live Paperback on Amazon KDP (A.K. Raman)",
+      "yt_url": "",
+      "ig_url": "",
+      "fb_url": "",
+      "amazon_url": "https://www.amazon.in/dp/B0HXYLXTW8"
     }
   ]
 }
