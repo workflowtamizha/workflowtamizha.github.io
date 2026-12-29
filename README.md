@@ -23,3 +23,17 @@ Moat: **daily proof + free product + audience trust**. Same style, same hook, sa
 - Facebook: https://www.facebook.com/workflowtamizha/
 - GitHub: https://github.com/workflowtamizha
 - Email: workflowtamizha@gmail.com
+
+## How this site works
+
+- Static site on GitHub Pages — no build step, no hosting cost (₹0)
+- `.github/workflows/sync-sheet.yml` runs every 6 hours: `scripts/sync_feed.py` pulls the public feed sheet and commits `data/public_feed.json`, so latest MV/SV/KDP counts and cards stay fresh automatically
+- DAY pill + video cards update with each publish day (DAY 19/100 live)
+
+## More
+
+- ▶️ YouTube: https://www.youtube.com/@WorkflowTamizha
+- 📸 Instagram: https://www.instagram.com/workflowtamizha
+- 👤 GitHub profile: https://github.com/workflowtamizha
+
+Star ⭐ pannunga if the free prompts helped you.
