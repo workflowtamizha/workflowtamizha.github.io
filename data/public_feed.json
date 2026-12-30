@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29T22:55:50Z",
+  "updated_at": "2026-12-30T23:03:07Z",
   "counts": {
-    "mv": 14,
-    "sv": 6,
+    "mv": 15,
+    "sv": 7,
     "kdp": 11,
-    "total": 31
+    "total": 33
   },
   "items": [
     {
@@ -346,6 +346,28 @@
       "yt_url": "https://youtube.com/shorts/VByfb4PAwGg",
       "ig_url": "https://www.instagram.com/reel/Dhhi5eVp68K/",
       "fb_url": "https://www.facebook.com/reel/1742982947364969",
+      "amazon_url": ""
+    },
+    {
+      "id": "MV-015",
+      "type": "MV",
+      "date": "2026-12-30",
+      "title": "🤯 AI Memory-ஐ Edit பண்ணலாம்! ⚡ n8n Nod Privacy Control Tamil #ai #n8n #shorts",
+      "subtitle": "n8n Nod 0.11.3 — Editable Shared AI Memory & Privacy Control",
+      "yt_url": "https://youtube.com/shorts/zSbgOIIy81o",
+      "ig_url": "https://www.instagram.com/reel/Dhk0Vh3Js7s/",
+      "fb_url": "https://www.facebook.com/reel/1627082199445073",
+      "amazon_url": ""
+    },
+    {
+      "id": "SV-007",
+      "type": "SV",
+      "date": "2026-12-30",
+      "title": "🚨 WhatsApp .APK = ₹133 Cr மோசடி! 😱 Fake APK Scam Alert #scamalert #shorts",
+      "subtitle": "Fake Android APK Scam — ₹133 Crore Lost (26,268 Complaints, 49 Arrested — I4C Alert)",
+      "yt_url": "https://youtube.com/shorts/fTJfu0RRa5Q",
+      "ig_url": "https://www.instagram.com/reel/DhkHxIcpo_6/",
+      "fb_url": "https://www.facebook.com/reel/1709361354007760/",
       "amazon_url": ""
     }
   ]
