@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30T23:03:07Z",
+  "updated_at": "2026-12-31T22:55:30Z",
   "counts": {
-    "mv": 15,
-    "sv": 7,
+    "mv": 16,
+    "sv": 8,
     "kdp": 11,
-    "total": 33
+    "total": 35
   },
   "items": [
     {
@@ -368,6 +368,28 @@
       "yt_url": "https://youtube.com/shorts/fTJfu0RRa5Q",
       "ig_url": "https://www.instagram.com/reel/DhkHxIcpo_6/",
       "fb_url": "https://www.facebook.com/reel/1709361354007760/",
+      "amazon_url": ""
+    },
+    {
+      "id": "MV-016",
+      "type": "MV",
+      "date": "2026-12-31",
+      "title": "🤯 220B AI ஆனா 12B Speed! ⚡ Tencent Hy4.1 Flash Open Weights Tamil #ai #shorts",
+      "subtitle": "Tencent Hy4.1 Flash — 220B Open-Weights Multimodal AI (12B Active, 1M Context)",
+      "yt_url": "https://youtube.com/shorts/WUiTuagDjvk",
+      "ig_url": "https://www.instagram.com/workflowtamizha/reel/DhnZIemJiAD/",
+      "fb_url": "https://www.facebook.com/reel/1968361984539999/",
+      "amazon_url": ""
+    },
+    {
+      "id": "SV-008",
+      "type": "SV",
+      "date": "2026-12-31",
+      "title": "எலான் மஸ்க் சொன்ன Singularity உண்மையா? 🤯 Viral Charts Fact Check #shorts",
+      "subtitle": "Elon Musk Singularity viral charts (math problems vs cyber incidents) — verified fact vs unproven hype",
+      "yt_url": "https://youtube.com/shorts/V2eBoStNxVw",
+      "ig_url": "https://www.instagram.com/workflowtamizha/reel/DhmsiTppm-2/",
+      "fb_url": "https://www.facebook.com/reel/1462820215838348/",
       "amazon_url": ""
     }
   ]
