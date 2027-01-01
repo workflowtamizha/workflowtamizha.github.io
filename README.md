@@ -28,7 +28,7 @@ Moat: **daily proof + free product + audience trust**. Same style, same hook, sa
 
 - Static site on GitHub Pages — no build step, no hosting cost (₹0)
 - `.github/workflows/sync-sheet.yml` runs every 6 hours: `scripts/sync_feed.py` pulls the public feed sheet and commits `data/public_feed.json`, so latest MV/SV/KDP counts and cards stay fresh automatically
-- DAY pill + video cards update with each publish day (DAY 19/100 live)
+- DAY pill + video cards update with each publish day (DAY 22/100 live)
 
 ## More
 
