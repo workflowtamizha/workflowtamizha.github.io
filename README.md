@@ -2,6 +2,10 @@
 
 **Problem → ₹0 Tool → 30 sec Result → Checklist**
 
+Just a normal Tamil guy who likes AI shortcuts! 💚 Green WT branding.
+
+**DAY 23/100 · MV 17 · SV 9 · EWA 5 · KDP 11 books live**
+
 Daily AI shortcut Tanglish-la: oru audience problem, oru ₹0 tool, 30 second-la screen-proof result, apram ready checklist.
 
 ## Six pillars
@@ -22,13 +26,15 @@ Moat: **daily proof + free product + audience trust**. Same style, same hook, sa
 - Instagram: https://www.instagram.com/workflowtamizha/
 - Facebook: https://www.facebook.com/workflowtamizha/
 - GitHub: https://github.com/workflowtamizha
+- Epdi Work Aagudhu YouTube: https://www.youtube.com/@EpdiWorkAagudhu — just a normal Tamil guy who likes knowing how things work! 💚 Green EW branding, daily 9:30 PM IST
+- Epdi Work Aagudhu Instagram: https://www.instagram.com/epdiworkaagudhu_
 - Email: workflowtamizha@gmail.com
 
 ## How this site works
 
 - Static site on GitHub Pages — no build step, no hosting cost (₹0)
 - `.github/workflows/sync-sheet.yml` runs every 6 hours: `scripts/sync_feed.py` pulls the public feed sheet and commits `data/public_feed.json`, so latest MV/SV/KDP counts and cards stay fresh automatically
-- DAY pill + video cards update with each publish day (DAY 22/100 live)
+- DAY pill + video cards update with each publish day (DAY 23/100 live)
 
 ## More
 
