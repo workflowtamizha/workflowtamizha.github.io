@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31T22:55:30Z",
+  "updated_at": "2027-01-01T22:58:32Z",
   "counts": {
-    "mv": 16,
-    "sv": 8,
+    "mv": 17,
+    "sv": 9,
     "kdp": 11,
-    "total": 35
+    "total": 37
   },
   "items": [
     {
@@ -390,6 +390,28 @@
       "yt_url": "https://youtube.com/shorts/V2eBoStNxVw",
       "ig_url": "https://www.instagram.com/workflowtamizha/reel/DhmsiTppm-2/",
       "fb_url": "https://www.facebook.com/reel/1462820215838348/",
+      "amazon_url": ""
+    },
+    {
+      "id": "SV-009",
+      "type": "SV",
+      "date": "2027-01-01",
+      "title": "🚨 Fake e-Challan SMS? 🚗 Correct Number இருந்தாலும் SCAM! ⚠️ #scamalert #shorts",
+      "subtitle": "MoRTH Official Alert — Fake e-Challan SMS & Fraudulent Payment Links (30 Dec 2026)",
+      "yt_url": "https://youtube.com/shorts/HqOm0pFERs0",
+      "ig_url": "https://www.instagram.com/reel/DhpRUmyJ3dX/",
+      "fb_url": "https://www.facebook.com/reel/2522904088238414",
+      "amazon_url": ""
+    },
+    {
+      "id": "MV-017",
+      "type": "MV",
+      "date": "2027-01-01",
+      "title": "🤯 Auto-Review Default ஆச்சு! ⚡ OpenAI Codex CLI 0.180 Tamil #openai #ai #shorts",
+      "subtitle": "OpenAI Codex CLI 0.180.0 — --effort Flag, Default Auto-Review & Live MCP Progress",
+      "yt_url": "https://youtube.com/shorts/yNexYC4_QNY",
+      "ig_url": "https://www.instagram.com/p/Dhp99B9JZTr/",
+      "fb_url": "https://www.facebook.com/reel/1732221514928930",
       "amazon_url": ""
     }
   ]
